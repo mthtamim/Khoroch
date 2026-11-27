@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PhoneLink family palette -->
+    <color name="bg">#101415</color>
+    <color name="card">#1C2326</color>
+    <color name="mint">#10B981</color>
+    <color name="bright">#2FD68F</color>
+    <color name="text">#EAF4EE</color>
+    <color name="text_secondary">#8FA79B</color>
+    <color name="outline">#2A3336</color>
+    <color name="error">#F87171</color>
+    <color name="nav_inactive">#7E938A</color>
+    <color name="btn_fill_night">#27313A</color>
+    <color name="amber">#F59E0B</color>
+    <color name="ic_launcher_background">#101415</color>
+    <!-- Light theme -->
+    <color name="light_bg">#F2F5F3</color>
+    <color name="light_card">#FFFFFF</color>
+    <color name="light_text">#101415</color>
+    <color name="light_secondary">#5A6B62</color>
+    <color name="light_outline">#D5DDD8</color>
+    <color name="light_chip">#E4EAE6</color>
+    <color name="light_error">#DC2626</color>
+    <color name="light_nav_inactive">#7A8A80</color>
+    <color name="light_amber">#D97706</color>
+    <color name="light_bright">#059669</color>
+    <!-- Chart palette -->
+    <color name="chart_1">#10B981</color>
+    <color name="chart_2">#38BDF8</color>
+    <color name="chart_3">#F59E0B</color>
+    <color name="chart_4">#F472B6</color>
+    <color name="chart_5">#A78BFA</color>
+    <color name="chart_6">#F87171</color>
+    <color name="chart_7">#34D399</color>
+    <color name="chart_8">#FBBF24</color>
+</resources>

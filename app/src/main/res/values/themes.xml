@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Khoroch" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="colorPrimary">@color/mint</item>
+        <item name="colorOnPrimary">@color/text</item>
+        <item name="colorSurface">@color/card</item>
+        <item name="colorOnSurface">@color/text</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="cardOutline">@color/outline</item>
+        <item name="chipFill">@color/btn_fill_night</item>
+        <item name="dangerColor">@color/error</item>
+        <item name="accentBright">@color/bright</item>
+        <item name="navInactive">@color/nav_inactive</item>
+        <item name="amberColor">@color/amber</item>
+    </style>
+    <style name="Theme.Khoroch.Light" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/light_bg</item>
+        <item name="android:statusBarColor">@color/light_bg</item>
+        <item name="android:navigationBarColor">@color/light_bg</item>
+        <item name="colorPrimary">@color/mint</item>
+        <item name="colorOnPrimary">@color/text</item>
+        <item name="colorSurface">@color/light_card</item>
+        <item name="colorOnSurface">@color/light_text</item>
+        <item name="colorOnSurfaceVariant">@color/light_secondary</item>
+        <item name="cardOutline">@color/light_outline</item>
+        <item name="chipFill">@color/light_chip</item>
+        <item name="dangerColor">@color/light_error</item>
+        <item name="accentBright">@color/light_bright</item>
+        <item name="navInactive">@color/light_nav_inactive</item>
+        <item name="amberColor">@color/light_amber</item>
+    </style>
+</resources>

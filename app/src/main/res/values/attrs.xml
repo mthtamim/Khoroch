@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="cardOutline" format="color" />
+    <attr name="chipFill" format="color" />
+    <attr name="dangerColor" format="color" />
+    <attr name="accentBright" format="color" />
+    <attr name="navInactive" format="color" />
+    <attr name="amberColor" format="color" />
+</resources>
