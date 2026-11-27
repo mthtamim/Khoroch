@@ -6,4 +6,9 @@
     <attr name="accentBright" format="color" />
     <attr name="navInactive" format="color" />
     <attr name="amberColor" format="color" />
+    <!-- Material attrs (Theme.Material3 parent): declared here so R.attr
+         resolves under AGP 8 non-transitive R classes. Format matches the
+         Material declarations, so AAPT merges without conflict. -->
+    <attr name="colorOnSurface" format="color" />
+    <attr name="colorOnSurfaceVariant" format="color" />
 </resources>

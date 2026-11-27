@@ -294,29 +294,29 @@ class HistoryFragment : Fragment() {
             .show(
                 getString(R.string.filter_title),
                 getString(R.string.apply_filter),
-                { values, _ ->
-                    typeFilter = typeItems.indexOf(values["type"] ?: getString(R.string.all)).coerceAtLeast(0)
-                    val cat = values["category"] ?: ""
-                    categoryFilter = if (cat == getString(R.string.all)) "" else cat
-                    val method = values["method"] ?: ""
-                    methodFilter = if (method == getString(R.string.all)) "" else method
-                    rangeFilter = rangeItems.indexOf(values["range"] ?: getString(R.string.all)).coerceAtLeast(0)
-                    tagFilter = values["tag"] ?: ""
-                    minAmt = (values["min"] ?: "").toLongOrNull()
-                    maxAmt = (values["max"] ?: "").toLongOrNull()
+                neutralLabel = getString(R.string.clear_filter),
+                onNeutral = {
+                    typeFilter = 0
+                    categoryFilter = ""
+                    methodFilter = ""
+                    tagFilter = ""
+                    rangeFilter = 0
+                    minAmt = null
+                    maxAmt = null
                     rebuild()
-                    true
-                },
-                getString(R.string.clear_filter)
-            ) {
-                typeFilter = 0
-                categoryFilter = ""
-                methodFilter = ""
-                tagFilter = ""
-                rangeFilter = 0
-                minAmt = null
-                maxAmt = null
+                }
+            ) { values, _ ->
+                typeFilter = typeItems.indexOf(values["type"] ?: getString(R.string.all)).coerceAtLeast(0)
+                val cat = values["category"] ?: ""
+                categoryFilter = if (cat == getString(R.string.all)) "" else cat
+                val method = values["method"] ?: ""
+                methodFilter = if (method == getString(R.string.all)) "" else method
+                rangeFilter = rangeItems.indexOf(values["range"] ?: getString(R.string.all)).coerceAtLeast(0)
+                tagFilter = values["tag"] ?: ""
+                minAmt = (values["min"] ?: "").toLongOrNull()
+                maxAmt = (values["max"] ?: "").toLongOrNull()
                 rebuild()
+                true
             }
     }
 

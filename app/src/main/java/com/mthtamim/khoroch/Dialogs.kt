@@ -175,12 +175,15 @@ class FormBuilder(private val ctx: Context) {
         return this
     }
 
+    // onOk is the LAST parameter on purpose: Kotlin binds a trailing lambda
+    // to the last parameter, so every call site's trailing { values, _ -> }
+    // lambda must land on onOk, not on onNeutral.
     fun show(
         title: String,
         okLabel: String,
-        onOk: (Map<String, String>, Map<String, Boolean>) -> Boolean,
         neutralLabel: String? = null,
-        onNeutral: (() -> Unit)? = null
+        onNeutral: (() -> Unit)? = null,
+        onOk: (Map<String, String>, Map<String, Boolean>) -> Boolean
     ) {
         val container = LinearLayout(ctx)
         container.orientation = LinearLayout.VERTICAL

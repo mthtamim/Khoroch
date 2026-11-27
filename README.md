@@ -65,3 +65,10 @@ GitHub Actions workflow (`.github/workflows/android.yml`) debug APK বানা
 ## সংস্করণ ইতিহাস
 
 - **v1.0.0 (vc 1)** — প্রথম সংস্করণ: ব্যক্তিগত খরচ + মেস ম্যানেজমেন্ট + সেটিংস।
+- **v1.0.0 CI fix (অপ্রকাশিত)** — CI run #1-এর দুটো কম্পাইল এরর ঠিক করা হয়েছে
+  (কোড-অনলি, CI-তে আবার চালানো বাকি): Material attr `colorOnSurface` /
+  `colorOnSurfaceVariant` এখন `attrs.xml`-এ ডিক্লেয়ার করা (AGP 8 non-transitive
+  R-এর কারণে Kotlin থেকে `R.attr.*` ব্যবহার করতে হলে নিজের attrs.xml-এ
+  ডিক্লেয়ার করতে হয়); `FormBuilder.show()`-এ `onOk` এখন শেষ প্যারামিটার,
+  যাতে trailing lambda সবসময় `onOk`-তেই বাঁধে — নতুন ফাংশন লিখলে ফাংশন-টাইপ
+  প্যারামিটার সবসময় শেষে রাখতে হবে।
